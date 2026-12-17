@@ -12,8 +12,8 @@
   "author": "Atticus Cornett <64325242+atticuscornett@users.noreply.github.com>",
   "license": "GPL-3.0 License",
   "devDependencies": {
-    "electron": "^43.4.1",
-    "electron-builder": "^26.15.3"
+    "electron": "^45.8.1",
+    "electron-builder": "^26.18.0"
   },
   "build": {
     "appId": "io.atticusc.atmosweather",
@@ -62,7 +62,7 @@
   },
   "dependencies": {
     "@turf/turf": "^7.2.0",
-    "electron-updater": "^6.1.7"
+    "electron-updater": "^6.8.11"
   },
   "repository": {
     "type": "git",
